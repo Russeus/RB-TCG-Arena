@@ -3847,7 +3847,7 @@
     "Domain": ["🔵 Mind"],
     "Set": ["01 - Origins"],
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": false
     }
   },
@@ -6024,7 +6024,7 @@
     "Domain": ["🟣 Chaos"],
     "Set": ["01 - Origins"],
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": false
     }
   },
@@ -6303,7 +6303,7 @@
     "Domain": ["🟣 Chaos"],
     "Set": ["01 - Origins"],
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": false
     }
   },
@@ -6458,7 +6458,7 @@
     "Domain": ["🟣 Chaos"],
     "Set": ["01 - Origins"],
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": false
     }
   },
@@ -6489,7 +6489,7 @@
     "Domain": ["🟣 Chaos"],
     "Set": ["01 - Origins"],
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": false
     }
   },
@@ -9790,7 +9790,7 @@
     "Domain": ["⚪ Neutral"],
     "Set": ["01 - Origins"],
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": false
     }
   },
@@ -10039,7 +10039,7 @@
     "Domain": ["⚪ Neutral"],
     "Set": ["01 - Origins"],
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": false
     }
   },
@@ -10070,7 +10070,7 @@
     "Domain": ["⚪ Neutral"],
     "Set": ["01 - Origins"],
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": false
     }
   },
@@ -10225,7 +10225,7 @@
     "Domain": ["⚪ Neutral"],
     "Set": ["01 - Origins"],
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": false
     }
   },
@@ -10287,7 +10287,7 @@
     "Domain": ["⚪ Neutral"],
     "Set": ["01 - Origins"],
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": false
     }
   },
@@ -12923,7 +12923,7 @@
     "Domain": ["🔴 Fury"],
     "Set": ["02 - Spiritforged"],
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": false
     }
   },
@@ -12955,7 +12955,7 @@
     "Domain": ["🔴 Fury"],
     "Set": ["02 - Spiritforged"],
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": false
     }
   },
@@ -16599,7 +16599,7 @@
     "Domain": ["🟣 Chaos"],
     "Set": ["02 - Spiritforged"],
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": false
     }
   },
@@ -38229,7 +38229,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -38261,7 +38261,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -38293,7 +38293,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -38325,7 +38325,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -38357,7 +38357,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -38389,7 +38389,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -38422,7 +38422,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -38454,7 +38454,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -38487,7 +38487,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -38519,7 +38519,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -38551,7 +38551,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -38583,7 +38583,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -38615,7 +38615,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -38647,7 +38647,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -38679,7 +38679,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -38711,7 +38711,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -38743,7 +38743,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -38775,7 +38775,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -38807,7 +38807,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -38839,7 +38839,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -38871,7 +38871,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -38903,7 +38903,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -38935,7 +38935,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -38967,7 +38967,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -39000,7 +39000,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -39033,7 +39033,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -39066,7 +39066,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -39098,7 +39098,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -39130,7 +39130,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -39162,7 +39162,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -39195,7 +39195,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -39227,7 +39227,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -39259,7 +39259,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -39291,7 +39291,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -39323,7 +39323,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -39355,7 +39355,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -39387,7 +39387,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -39419,7 +39419,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -39451,7 +39451,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -39483,7 +39483,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -39515,7 +39515,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -39547,7 +39547,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -39579,7 +39579,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -39611,7 +39611,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -39643,7 +39643,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -39675,7 +39675,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -39707,7 +39707,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -39740,7 +39740,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -39773,7 +39773,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -39805,7 +39805,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -39837,7 +39837,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -39869,7 +39869,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -39901,7 +39901,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -39933,7 +39933,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -39965,7 +39965,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -39998,7 +39998,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -40030,7 +40030,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -40062,7 +40062,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -40095,7 +40095,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -40127,7 +40127,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -40159,7 +40159,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -40191,7 +40191,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -40223,7 +40223,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -40255,7 +40255,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -40287,7 +40287,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -40319,7 +40319,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -40351,7 +40351,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -40383,7 +40383,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -40415,7 +40415,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -40447,7 +40447,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -40479,7 +40479,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -40511,7 +40511,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -40543,7 +40543,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -40575,7 +40575,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -40607,7 +40607,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -40639,7 +40639,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -40671,7 +40671,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -40703,7 +40703,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -40735,7 +40735,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -40767,7 +40767,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -40799,7 +40799,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -40831,7 +40831,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -40864,7 +40864,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -40896,7 +40896,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -40928,7 +40928,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -40960,7 +40960,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -40992,7 +40992,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -41024,7 +41024,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -41056,7 +41056,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -41088,7 +41088,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -41120,7 +41120,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -41152,7 +41152,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -41184,7 +41184,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -41216,7 +41216,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -41248,7 +41248,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -41280,7 +41280,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -41312,7 +41312,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -41344,7 +41344,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -41376,7 +41376,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -41408,7 +41408,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -41440,7 +41440,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -41472,7 +41472,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -41504,7 +41504,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -41536,7 +41536,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -41568,7 +41568,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -41600,7 +41600,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -41632,7 +41632,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -41665,7 +41665,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -41697,7 +41697,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -41729,7 +41729,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -41761,7 +41761,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -41793,7 +41793,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -41825,7 +41825,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -41858,7 +41858,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -41891,7 +41891,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -41923,7 +41923,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -41955,7 +41955,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -41987,7 +41987,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -42020,7 +42020,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -42052,7 +42052,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -42084,7 +42084,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -42116,7 +42116,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -42148,7 +42148,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -42180,7 +42180,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -42212,7 +42212,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -42244,7 +42244,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -42276,7 +42276,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -42309,7 +42309,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -42342,7 +42342,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -42374,7 +42374,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -42406,7 +42406,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -42438,7 +42438,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -42470,7 +42470,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -42503,7 +42503,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -42535,7 +42535,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -42567,7 +42567,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -42600,7 +42600,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -42632,7 +42632,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -42664,7 +42664,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -42696,7 +42696,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -42728,7 +42728,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -42760,7 +42760,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -42792,7 +42792,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -42824,7 +42824,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -42857,7 +42857,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -42889,7 +42889,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -42921,7 +42921,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -42953,7 +42953,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -42986,7 +42986,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -43019,7 +43019,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -43051,7 +43051,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -43083,7 +43083,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -43115,7 +43115,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -43147,7 +43147,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -43179,7 +43179,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -43211,7 +43211,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -43243,7 +43243,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -43275,7 +43275,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -43307,7 +43307,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -43340,7 +43340,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -43372,7 +43372,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -43405,7 +43405,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -43438,7 +43438,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -43470,7 +43470,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -43502,7 +43502,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -43534,7 +43534,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -43566,7 +43566,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -43598,7 +43598,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -43630,7 +43630,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -43662,7 +43662,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -43694,7 +43694,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -43726,7 +43726,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -43759,7 +43759,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -43791,7 +43791,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -43824,7 +43824,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -43856,7 +43856,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -43888,7 +43888,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -43920,7 +43920,7 @@
     "Domain": ["⚪ Neutral"],
     "Set": ["05 - Radiance"],
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -43952,7 +43952,7 @@
     "Domain": ["⚪ Neutral"],
     "Set": ["05 - Radiance"],
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -43983,7 +43983,7 @@
     "Domain": ["⚪ Neutral"],
     "Set": ["05 - Radiance"],
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -44014,7 +44014,7 @@
     "Domain": ["⚪ Neutral"],
     "Set": ["05 - Radiance"],
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -44046,7 +44046,7 @@
     "Domain": ["⚪ Neutral"],
     "Set": ["05 - Radiance"],
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -44078,7 +44078,7 @@
     "Domain": ["⚪ Neutral"],
     "Set": ["05 - Radiance"],
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -44109,7 +44109,7 @@
     "Domain": ["⚪ Neutral"],
     "Set": ["05 - Radiance"],
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -44140,7 +44140,7 @@
     "Domain": ["⚪ Neutral"],
     "Set": ["05 - Radiance"],
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -44171,7 +44171,7 @@
     "Domain": ["⚪ Neutral"],
     "Set": ["05 - Radiance"],
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -44202,7 +44202,7 @@
     "Domain": ["⚪ Neutral"],
     "Set": ["05 - Radiance"],
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -44233,7 +44233,7 @@
     "Domain": ["⚪ Neutral"],
     "Set": ["05 - Radiance"],
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -44264,7 +44264,7 @@
     "Domain": ["⚪ Neutral"],
     "Set": ["05 - Radiance"],
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -44295,7 +44295,7 @@
     "Domain": ["⚪ Neutral"],
     "Set": ["05 - Radiance"],
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -44326,7 +44326,7 @@
     "Domain": ["⚪ Neutral"],
     "Set": ["05 - Radiance"],
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -44357,7 +44357,7 @@
     "Domain": ["⚪ Neutral"],
     "Set": ["05 - Radiance"],
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -44388,7 +44388,7 @@
     "Domain": ["⚪ Neutral"],
     "Set": ["05 - Radiance"],
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -44419,7 +44419,7 @@
     "Domain": ["⚪ Neutral"],
     "Set": ["05 - Radiance"],
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -44450,7 +44450,7 @@
     "Domain": ["⚪ Neutral"],
     "Set": ["05 - Radiance"],
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -44481,7 +44481,7 @@
     "Domain": ["⚪ Neutral"],
     "Set": ["05 - Radiance"],
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -44512,7 +44512,7 @@
     "Domain": ["⚪ Neutral"],
     "Set": ["05 - Radiance"],
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -44543,7 +44543,7 @@
     "Domain": ["⚪ Neutral"],
     "Set": ["05 - Radiance"],
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -44575,7 +44575,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -44608,7 +44608,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -44641,7 +44641,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -44674,7 +44674,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -44707,7 +44707,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -44739,7 +44739,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -44771,7 +44771,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -44803,7 +44803,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -44835,7 +44835,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -44867,7 +44867,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -44899,7 +44899,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -44931,7 +44931,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -44963,7 +44963,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -44995,7 +44995,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -45027,7 +45027,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -45059,7 +45059,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -45091,7 +45091,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -45123,7 +45123,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -45315,7 +45315,7 @@
     "Domain": ["⚪ Neutral"],
     "Set": ["05 - Radiance"],
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -45347,7 +45347,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -45379,7 +45379,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -45411,7 +45411,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -45443,7 +45443,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -45475,7 +45475,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -45538,7 +45538,7 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
       "RAD": true
     }
   },
@@ -46016,7 +46016,583 @@
     "Set": ["05 - Radiance"],
     "_unreleased": false,
     "_legal": {
-      "VEN": false,
+      "LGC": true,
+      "RAD": true
+    }
+  },
+  "LGC-029": {
+    "id": "LGC-029",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": {
+          "en": "Tryndamere, Wrathful",
+          "zh": ""
+        },
+        "type": "Unit",
+        "cost": 7,
+        "image": {
+          "en": "https://russeus.github.io/RB-TCG-Arena/Images/LGC-029.webp",
+          "zh": ""
+        },
+        "isHorizontal": false
+      }
+    },
+    "name": {
+      "en": "Tryndamere, Wrathful",
+      "zh": ""
+    },
+    "type": "Unit",
+    "cost": 7,
+    "Domain": ["🔴 Fury"],
+    "Set": ["06 - Legacy"],
+    "_unreleased": true,
+    "_legal": {
+      "VEN": true,
+      "RAD": false
+    }
+  },
+  "LGC-056": {
+    "id": "LGC-056",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": {
+          "en": "Backwoods Ascetic",
+          "zh": ""
+        },
+        "type": "Unit",
+        "cost": 4,
+        "image": {
+          "en": "https://russeus.github.io/RB-TCG-Arena/Images/LGC-056.webp",
+          "zh": ""
+        },
+        "isHorizontal": false
+      }
+    },
+    "name": {
+      "en": "Backwoods Ascetic",
+      "zh": ""
+    },
+    "type": "Unit",
+    "cost": 4,
+    "Domain": ["🟢 Calm"],
+    "Set": ["06 - Legacy"],
+    "_unreleased": true,
+    "_legal": {
+      "VEN": true,
+      "RAD": false
+    }
+  },
+  "LGC-095": {
+    "id": "LGC-095",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": {
+          "en": "Piltovan Demolisher",
+          "zh": ""
+        },
+        "type": "Unit",
+        "cost": 13,
+        "image": {
+          "en": "https://russeus.github.io/RB-TCG-Arena/Images/LGC-095.webp",
+          "zh": ""
+        },
+        "isHorizontal": false
+      }
+    },
+    "name": {
+      "en": "Piltovan Demolisher",
+      "zh": ""
+    },
+    "type": "Unit",
+    "cost": 13,
+    "Domain": ["🔵 Mind"],
+    "Set": ["06 - Legacy"],
+    "_unreleased": true,
+    "_legal": {
+      "VEN": true,
+      "RAD": false
+    }
+  },
+  "LGC-135": {
+    "id": "LGC-135",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": {
+          "en": "Journey to the Freljord",
+          "zh": ""
+        },
+        "type": "Spell",
+        "cost": 2,
+        "image": {
+          "en": "https://russeus.github.io/RB-TCG-Arena/Images/LGC-135.webp",
+          "zh": ""
+        },
+        "isHorizontal": false
+      }
+    },
+    "name": {
+      "en": "Journey to the Freljord",
+      "zh": ""
+    },
+    "type": "Spell",
+    "cost": 2,
+    "Domain": ["🟠 Body"],
+    "Set": ["06 - Legacy"],
+    "_unreleased": true,
+    "_legal": {
+      "VEN": true,
+      "RAD": false
+    }
+  },
+  "LGC-171": {
+    "id": "LGC-171",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": {
+          "en": "Conflicted Conscript",
+          "zh": ""
+        },
+        "type": "Unit",
+        "cost": 3,
+        "image": {
+          "en": "https://russeus.github.io/RB-TCG-Arena/Images/LGC-171.webp",
+          "zh": ""
+        },
+        "isHorizontal": false
+      }
+    },
+    "name": {
+      "en": "Conflicted Conscript",
+      "zh": ""
+    },
+    "type": "Unit",
+    "cost": 3,
+    "tokens": ["OGN-272"],
+    "Domain": ["🟡 Order"],
+    "Set": ["06 - Legacy"],
+    "_unreleased": true,
+    "_legal": {
+      "VEN": true,
+      "RAD": false
+    }
+  },
+  "LGC-205": {
+    "id": "LGC-205",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": {
+          "en": "Singed, Mad Chemist",
+          "zh": ""
+        },
+        "type": "Legend",
+        "cost": 0,
+        "image": {
+          "en": "https://russeus.github.io/RB-TCG-Arena/Images/LGC-205.webp",
+          "zh": ""
+        },
+        "isHorizontal": false
+      }
+    },
+    "name": {
+      "en": "Singed, Mad Chemist",
+      "zh": ""
+    },
+    "type": "Legend",
+    "cost": 0,
+    "Domain": ["🔴 Fury", "🔵 Mind"],
+    "Set": ["06 - Legacy"],
+    "_unreleased": true,
+    "_legal": {
+      "VEN": true,
+      "RAD": false
+    }
+  },
+  "LGC-214": {
+    "id": "LGC-214",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": {
+          "en": "Upgrade!!!",
+          "zh": ""
+        },
+        "type": "Spell",
+        "cost": 6,
+        "image": {
+          "en": "https://russeus.github.io/RB-TCG-Arena/Images/LGC-214.webp",
+          "zh": ""
+        },
+        "isHorizontal": false
+      }
+    },
+    "name": {
+      "en": "Upgrade!!!",
+      "zh": ""
+    },
+    "type": "Spell",
+    "cost": 6,
+    "tokens": ["LGC-T06"],
+    "Domain": ["🟢 Calm", "🔵 Mind"],
+    "Set": ["06 - Legacy"],
+    "_unreleased": true,
+    "_legal": {
+      "VEN": true,
+      "RAD": false
+    }
+  },
+  "LGC-223": {
+    "id": "LGC-223",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": {
+          "en": "Lux, Light of Demacia",
+          "zh": ""
+        },
+        "type": "Legend",
+        "cost": 0,
+        "image": {
+          "en": "https://russeus.github.io/RB-TCG-Arena/Images/LGC-223.webp",
+          "zh": ""
+        },
+        "isHorizontal": false
+      }
+    },
+    "name": {
+      "en": "Lux, Light of Demacia",
+      "zh": ""
+    },
+    "type": "Legend",
+    "cost": 0,
+    "Domain": ["🔵 Mind", "🟡 Order"],
+    "Set": ["06 - Legacy"],
+    "_unreleased": true,
+    "_legal": {
+      "VEN": true,
+      "RAD": false
+    }
+  },
+  "LGC-239": {
+    "id": "LGC-239",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": {
+          "en": "Wanderer's Seal",
+          "zh": ""
+        },
+        "type": "Gear",
+        "cost": 1,
+        "image": {
+          "en": "https://russeus.github.io/RB-TCG-Arena/Images/LGC-239.webp",
+          "zh": ""
+        },
+        "isHorizontal": false
+      }
+    },
+    "name": {
+      "en": "Wanderer's Seal",
+      "zh": ""
+    },
+    "type": "Gear",
+    "cost": 1,
+    "Domain": ["⚪ Neutral"],
+    "Set": ["06 - Legacy"],
+    "_unreleased": true,
+    "_legal": {
+      "VEN": true,
+      "RAD": false
+    }
+  },
+  "LGC-252": {
+    "id": "LGC-252",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": {
+          "en": "Singed, Mad Chemist",
+          "zh": ""
+        },
+        "type": "Legend",
+        "cost": 0,
+        "image": {
+          "en": "https://russeus.github.io/RB-TCG-Arena/Images/LGC-252.webp",
+          "zh": ""
+        },
+        "isHorizontal": false
+      }
+    },
+    "name": {
+      "en": "Singed, Mad Chemist",
+      "zh": ""
+    },
+    "type": "Legend",
+    "cost": 0,
+    "Domain": ["🔴 Fury", "🔵 Mind"],
+    "Set": ["06 - Legacy"],
+    "_unreleased": true,
+    "_legal": {
+      "VEN": true,
+      "RAD": false
+    }
+  },
+  "LGC-R01a": {
+    "id": "LGC-R01a",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": {
+          "en": "Fury Rune",
+          "zh": ""
+        },
+        "type": "Runes",
+        "cost": 0,
+        "image": {
+          "en": "https://russeus.github.io/RB-TCG-Arena/Images/LGC-R01a.webp",
+          "zh": ""
+        },
+        "isHorizontal": false
+      }
+    },
+    "name": {
+      "en": "Fury Rune",
+      "zh": ""
+    },
+    "type": "Runes",
+    "cost": 0,
+    "Domain": ["🔴 Fury"],
+    "Set": ["06 - Legacy"],
+    "_unreleased": true,
+    "_legal": {
+      "LGC": true,
+      "RAD": true
+    }
+  },
+  "LGC-R02a": {
+    "id": "LGC-R02a",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": {
+          "en": "Calm Rune",
+          "zh": ""
+        },
+        "type": "Runes",
+        "cost": 0,
+        "image": {
+          "en": "https://russeus.github.io/RB-TCG-Arena/Images/LGC-R02a.webp",
+          "zh": ""
+        },
+        "isHorizontal": false
+      }
+    },
+    "name": {
+      "en": "Calm Rune",
+      "zh": ""
+    },
+    "type": "Runes",
+    "cost": 0,
+    "Domain": ["🟢 Calm"],
+    "Set": ["06 - Legacy"],
+    "_unreleased": true,
+    "_legal": {
+      "LGC": true,
+      "RAD": true
+    }
+  },
+  "LGC-R03a": {
+    "id": "LGC-R03a",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": {
+          "en": "Mind Rune",
+          "zh": ""
+        },
+        "type": "Runes",
+        "cost": 0,
+        "image": {
+          "en": "https://russeus.github.io/RB-TCG-Arena/Images/LGC-R03a.webp",
+          "zh": ""
+        },
+        "isHorizontal": false
+      }
+    },
+    "name": {
+      "en": "Mind Rune",
+      "zh": ""
+    },
+    "type": "Runes",
+    "cost": 0,
+    "Domain": ["🔵 Mind"],
+    "Set": ["06 - Legacy"],
+    "_unreleased": true,
+    "_legal": {
+      "LGC": true,
+      "RAD": true
+    }
+  },
+  "LGC-R04a": {
+    "id": "LGC-R04a",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": {
+          "en": "Body Rune",
+          "zh": ""
+        },
+        "type": "Runes",
+        "cost": 0,
+        "image": {
+          "en": "https://russeus.github.io/RB-TCG-Arena/Images/LGC-R04a.webp",
+          "zh": ""
+        },
+        "isHorizontal": false
+      }
+    },
+    "name": {
+      "en": "Body Rune",
+      "zh": ""
+    },
+    "type": "Runes",
+    "cost": 0,
+    "Domain": ["🟠 Body"],
+    "Set": ["06 - Legacy"],
+    "_unreleased": true,
+    "_legal": {
+      "LGC": true,
+      "RAD": true
+    }
+  },
+  "LGC-R05a": {
+    "id": "LGC-R05a",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": {
+          "en": "Chaos Rune",
+          "zh": ""
+        },
+        "type": "Runes",
+        "cost": 0,
+        "image": {
+          "en": "https://russeus.github.io/RB-TCG-Arena/Images/LGC-R05a.webp",
+          "zh": ""
+        },
+        "isHorizontal": false
+      }
+    },
+    "name": {
+      "en": "Chaos Rune",
+      "zh": ""
+    },
+    "type": "Runes",
+    "cost": 0,
+    "Domain": ["🟣 Chaos"],
+    "Set": ["06 - Legacy"],
+    "_unreleased": true,
+    "_legal": {
+      "LGC": true,
+      "RAD": true
+    }
+  },
+  "LGC-R06a": {
+    "id": "LGC-R06a",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": {
+          "en": "Order Rune",
+          "zh": ""
+        },
+        "type": "Runes",
+        "cost": 0,
+        "image": {
+          "en": "https://russeus.github.io/RB-TCG-Arena/Images/LGC-R06a.webp",
+          "zh": ""
+        },
+        "isHorizontal": false
+      }
+    },
+    "name": {
+      "en": "Order Rune",
+      "zh": ""
+    },
+    "type": "Runes",
+    "cost": 0,
+    "Domain": ["🟡 Order"],
+    "Set": ["06 - Legacy"],
+    "_unreleased": true,
+    "_legal": {
+      "LGC": true,
+      "RAD": true
+    }
+  },
+  "LGC-T06": {
+    "id": "LGC-T06",
+    "isToken": true,
+    "face": {
+      "front": {
+        "name": {
+          "en": "Scrap",
+          "zh": ""
+        },
+        "type": "Gear",
+        "cost": 0,
+        "image": {
+          "en": "https://russeus.github.io/RB-TCG-Arena/Images/LGC-T06.webp",
+          "zh": ""
+        },
+        "isHorizontal": false
+      }
+    },
+    "name": {
+      "en": "Scrap",
+      "zh": ""
+    },
+    "type": "Gear",
+    "cost": 0,
+    "Domain": ["⚪ Neutral"],
+    "Set": ["06 - Legacy"],
+    "_legal": {
+      "VEN": true,
+      "RAD": true
+    }
+  },
+  "LGC-T07": {
+    "id": "LGC-T07",
+    "isToken": true,
+    "face": {
+      "front": {
+        "name": {
+          "en": "Scrap",
+          "zh": ""
+        },
+        "type": "Gear",
+        "cost": 0,
+        "image": {
+          "en": "https://russeus.github.io/RB-TCG-Arena/Images/LGC-T07.webp",
+          "zh": ""
+        },
+        "isHorizontal": false
+      }
+    },
+    "name": {
+      "en": "Scrap",
+      "zh": ""
+    },
+    "type": "Gear",
+    "cost": 0,
+    "Domain": ["⚪ Neutral"],
+    "Set": ["06 - Legacy"],
+    "_legal": {
+      "VEN": true,
       "RAD": true
     }
   }

@@ -2,7 +2,7 @@
     "additionalLanguages": ["zh"],
     "en": {
         "Gameplay": {
-            "Classic": "Legacy (Vendetta)",
+            "Classic": "Preview (Legacy)",
             "Unleashed": "Standard (Radiance)",
             "Multiplayer": "Multiplayer (Radiance)",
             "2v2": "2v2 (Radiance)",
@@ -17,7 +17,7 @@
     },
     "zh": {
         "Gameplay": {
-            "Classic": "Legacy (Vendetta)",
+            "Classic": "Preview (Legacy)",
             "Unleashed": "Standard (Radiance)",
             "Multiplayer": "Multiplayer (Radiance)",
             "2v2": "2v2 (Radiance)",
